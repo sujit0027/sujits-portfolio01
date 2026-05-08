@@ -1,0 +1,492 @@
+@font-face {
+  font-family: "display";
+  src: url(/fonts/DMSerifDisplay-Regular.ttf);
+}
+@font-face {
+  font-family: italic;
+  src: url(/fonts/DMSerifDisplay-Italic.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "display";
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+main {
+  width: 100%;
+  position: relative;
+}
+#about-layout {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex; /* Flex add kiya */
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8vw;
+  color: white;
+  z-index: 10;
+}
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 3vh 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+#navbar a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #000;
+  font-size: 0.785rem;
+  height: 2.5vh;
+  overflow: hidden;
+}
+#navbar a span {
+  display: block;
+  font-family: sans-serif;
+  transform: translateY(0%);
+  transition: all 0.3s ease;
+}
+#navbar a:hover span {
+  transform: translateY(-100%);
+}
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+section {
+  width: 100%;
+  position: relative;
+}
+
+#projects{
+  min-height: 3000px;
+}
+.about-title .char {
+    display: inline-block;
+    will-change: transform, opacity;
+}
+#about {
+  min-height: 3000px;
+}
+@media (max-width: 767px) {
+  #projects{
+    min-height: 1800px;
+  }
+  #about{
+    min-height: 1000px;
+  }
+}
+#hero {
+  z-index: 0;
+  height: 100vh;
+}
+#hero-layout {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.full-name,
+.job-role {
+  font-size: clamp(3rem, 6vw, 10rem);
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.birth,
+.journey {
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.hero-footer {
+  position: absolute;
+  bottom: 5%;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+}
+.btm-left,
+.btm-right {
+  font-size: 0.9rem;
+  font-weight: 800;
+  max-width: 250px;
+  letter-spacing: 0.01em;
+}
+.btm-right {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+#hero-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.prj-container {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.prj-title {
+  display: flex;
+  white-space: nowrap;
+  width: fit-content;
+  gap: 1vw;
+  will-change: transform;
+}
+
+.prj-title div {
+  text-transform: uppercase;
+  font-size: clamp(3rem, 4vw, 5rem);
+  font-weight: 800;
+  display: inline-block;
+  padding-right: 2vw;
+  flex-shrink: 0;
+}
+
+/* SplitText characters styling */
+.prj-title div div {
+  display: inline-block !important;
+  will-change: transform;
+}
+#project-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+.abt-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+.about-left {
+  width: 50%;
+  padding: 5vw;
+  position: relative;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-right {
+  width: 50%;
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2vh;
+}
+.about-title div {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+.tags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1vw;
+}
+.about-left canvas {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+}
+#footer {
+  width: 100%;
+  height: 100vh;
+  background: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15vh 5vw 5vh 5vw;
+  position: relative;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+.footer-title {
+  font-size: clamp(4rem, 12vw, 12rem);
+  line-height: 0.85;
+  text-transform: uppercase;
+  font-family: "display";
+}
+
+.footer-tag {
+  font-size: 1.5rem;
+  font-weight: 500;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: sans-serif;
+}
+
+.footer-tag:hover {
+  opacity: 1;
+  padding-left: 10px;
+}
+
+.inner-footer {
+  width: 100%;
+}
+
+.footer-bottom-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin-bottom: 4vh;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2.5vw;
+}
+
+.quate{
+  font-size: 2rem;
+  font-family: italic;
+}
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.5;
+  transition: 0.3s;
+  font-family: sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+}
+
+.footer-copy {
+  font-size: 0.75rem;
+  opacity: 0.5;
+  font-family: sans-serif;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+}
+
+
+#transition-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  z-index: 10000;
+  transform: translateY(100%);
+  pointer-events: none;
+  will-change: transform;
+}
+
+#transition-overlay-white {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  z-index: 10001; /* Isse zyada kar diya */
+  transform: translateY(100%);
+  pointer-events: none;
+  will-change: transform;
+}
+
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  z-index: 20000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#loader-white {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  z-index: 19999;
+}
+
+
+#loader-progress {
+  color: #fff;
+  font-size: clamp(5rem, 15vw, 15rem);
+  font-family: "display";
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+/* 📱 MOBILE & TABLET RESPONSIVENESS */
+@media (max-width: 1024px) {
+  #navbar {
+    padding: 2vh 4vw;
+  }
+  .nav-left a, .nav-right a {
+    font-size: 0.7rem;
+    margin-right: 3vw;
+  }
+  .full-name, .job-role {
+    font-size: clamp(2rem, 10vw, 5rem);
+  }
+  .hero-footer {
+    flex-direction: column;
+    gap: 2vh;
+    text-align: center;
+    bottom: 5vh;
+  }
+  .btm-left, .btm-right {
+    max-width: 100%;
+    font-size: 0.8rem;
+  }
+  .prj-container, .abt-container {
+    height: 100vh; /* Canvas poori screen cover kare mobile pe bhi */
+  }
+
+  #about-layout {
+    flex-direction: column;
+    height: 100%;
+    padding: 15vh 6vw; /* Thoda zyada top padding nav ke liye */
+    justify-content: flex-start;
+    gap: 5vh;
+  }
+
+  .abt-container {
+    display: flex;
+    flex-direction: column; /* Canvas upar, Text niche */
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .about-left, .about-right {
+    width: 100%;
+    height: 50vh; /* Canvas ko mobile pe aadhi screen di */
+    position: relative;
+  }
+  .about-left{
+    gap: 0vh;
+  }
+  .about-left canvas {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+}
+
+  .about-right {
+    height: auto;
+    padding: 2vh 1.2vw;
+  }
+
+  .about-title {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    width: 100%;
+  }
+
+  .tags {
+    margin-top: 0vh;
+    gap: 2vw;
+    flex-wrap: wrap; /* Tags mobile pe wrap hon */
+  }
+
+  .tag {
+    font-size: 0.8rem;
+    padding: 1vh 3vw;
+  }
+
+  .footer-title {
+    font-size: 4rem;
+  }
+  
+  .footer-flex {
+    flex-direction: column;
+    gap: 3vh;
+    align-items: flex-start;
+  }
+  
+  .quate {
+    font-size: 1.2rem;
+    width: 100%;
+    margin-top: 2vh;
+  }
+}
+
+

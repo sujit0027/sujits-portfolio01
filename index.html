@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sujit Sahani | Frontend Developer & Creative Coder</title>
+    <meta name="description" content="Portfolio of Sujit Sahani, a Frontend Developer specialized in interactive web experiences.">
+    <link rel="shortcut icon" href="/assets/favicon.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="transition-overlay"></div>
+    <div id="transition-overlay-white"></div>
+    <div id="loader-white"></div>
+    <div id="loader">
+      <div id="loader-progress">0%</div>
+    </div>
+    <main id="main">
+      <nav id="navbar">
+        <div class="nav-left">
+          <a href="#projects"><span>work</span><span>work</span></a><a href="#hero"><span>Experments</span><span>Experments</span></a><a href="#about"><span>About</span><span>About</span></a>
+        </div>
+        <div class="nav-right">
+          <a href="#"><span>Github</span><span>Github</span></a><a href="#"><span>linkedin</span><span>linkedin</span></a>
+        </div>
+      </nav>
+      <section id="hero">
+          <div id="hero-layout">
+            <div class="full-name">sujit sahani <span class="birth">born in 2011</span></div>
+            <div class="job-role">frontend developer</div>
+            <div class="journey">journey from 2025</div>
+            <div class="hero-footer">
+              <div class="btm-left">Building GPU-powered web experiences and animation systems.</div>
+              <div class="btm-right">Available for freelance</div>
+            </div>
+          </div>
+          <canvas id="hero-canvas"></canvas>
+      </section>
+      <section id="projects">
+        <div class="prj-container">
+          <div class="prj-title">
+            <div>projects that speaks for our creativity and execution</div>
+            <div>projects that speaks for our creativity and execution</div>
+          </div>
+          <canvas id="project-canvas"></canvas>
+        </div>
+      </section>
+      <section id="about">
+        <div class="abt-container">
+          <div class="about-left">
+            <!-- <img src="src/assets/sujit.png" alt="Sujit Frontend Developer"> -->
+             <canvas id="about-canvas"></canvas>
+          </div>
+          <div class="about-right">
+            <div class="about-title">I am a Frontend Developer focused on building modern, interactive, and high perfornmance web experiences. I speacialize in creating smooth UI animations and visually engaging interfaces using advanced animation systems (SparkFlow own made system) and custom shaders.</div>
+            <div class="tags">
+              <div class="tag">code ↙</div>
+              <div class="tag">design ↙</div>
+              <div class="tag">craft ↙</div>
+              <div class="tag">experiments ↙</div>
+            </div> 
+          </div>
+        </div>
+      </section>
+      <footer id="footer">
+        <div class="footer-content">
+          <h1 class="footer-title">HAVE AN IDEA?</h1>
+          <div class="footer-tag">Let's Build it together ↗</div>
+          <div class="quate">A Man's character is seen or it's tested when he has everything, <br> and a Woman's character is tested and seen when her Man has nothing.</div>
+        </div>
+        <div class="inner-footer">
+          <div class="footer-bottom-line"></div>
+          <div class="footer-flex">
+            <div class="footer-links">
+              <a href="https://www.instagram.com/its_djsujit027" target="_blank">INSTAGRAM</a>
+              <a href="#">TWITTER</a>
+              <a href="#">LINKEDIN</a>
+              <a href="#">GITHUB</a>
+            </div>
+            <div class="footer-copy">
+              <span>SUJIT SAHANI © 2026</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <script type="module" src="src/scripts/gravity.js"></script>
+    <script type="module" src="src/scripts/wind-slider.js"></script>
+    <script type="module" src="src/scripts/character-reveal.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
